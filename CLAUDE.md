@@ -7,7 +7,7 @@ A one-page portfolio on rlukafiardi.github.io: CV experience as a timeline first
 - Source: `~/Downloads/Resume - Radikal Lukafiardi.pdf` (experience, skills) and each project's CLAUDE.md (numbers). No other data.
 - The CV PDF is not published: it contains a phone number.
 
-## Decisions
+## Key decisions
 - 2026-11-09: plain HTML/CSS, English only, experience timeline from the CV only (no employer case studies), brand palette from `social-posting`.
 - 2026-11-09: contact = GitHub, LinkedIn, mailto (email public by the owner's choice).
 - Private project (idx-sharia-lq45) shown as a card with no repo link and no diagram (the diagram names the Yahoo terms caveat).
