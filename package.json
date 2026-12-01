@@ -19,6 +19,6 @@
   },
   "homepage": "https://github.com/rlukafiardi/rlukafiardi.github.io#readme",
   "devDependencies": {
-    "puppeteer-core": "25.16.0"
+    "puppeteer-core": "25.18.1"
   }
 }
